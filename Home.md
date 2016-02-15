@@ -2,4 +2,4 @@ Xposed module to apply Swiftkey themes from external storage + resizing key text
 Just set your themelist.json, enable key label resize if you wish, restart android and your themes will be listed in Swiftkey themes setting just like any build-in theme... Apply it, done...
 Enjoy!
 
-![](/Screenshot.png)
+![alt tag](/Screenshot.png)
